@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <h1>Temperature Converter</h1>
+        <p class="subtitle">Fast & Accurate Conversions</p>
+
+        <div class="converter-box">
+            <div class="input-group">
+                <label for="temperature">Enter Temperature</label>
+                <input type="number" id="temperature" placeholder="0.00" step="any">
+                <span id="error-msg" class="error-msg">Please enter a valid number</span>
+            </div>
+
+            <div class="units-group">
+                <div class="unit-select">
+                    <label for="from-unit">From</label>
+                    <select id="from-unit">
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </div>
+
+                <div class="swap-icon" id="swap-units">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                </div>
+
+                <div class="unit-select">
+                    <label for="to-unit">To</label>
+                    <select id="to-unit">
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="convert-btn">Convert Temperature</button>
+
+            <div class="result-container">
+                <p class="result-label">Result</p>
+                <div class="result-value" id="result">---</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
